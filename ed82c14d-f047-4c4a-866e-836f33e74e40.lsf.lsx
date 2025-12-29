@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="7" revision="1" build="3" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="ed82c14d-f047-4c4a-866e-836f33e74e40" />
+					<attribute id="Name" type="LSString" value="DEN_UnfortunateGnome_Boots" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="c1f9f7af-cdb2-49f6-8459-521f2b9263cb" />
+					<attribute id="ReadinessFlags" type="uint32" value="128" />
+					<attribute id="Flag" type="uint8" value="0" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h136dfa37gebc8g4e53g89f1g59bca7a4d9fb" version="1" />
+					<attribute id="Stats" type="FixedString" value="Quest_DEN_ARM_LuckyBoots" />
+					<attribute id="Description" type="TranslatedString" handle="ha9797fe1g32eeg4f57g9c25gdaf3e8d424f8" version="1" />
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

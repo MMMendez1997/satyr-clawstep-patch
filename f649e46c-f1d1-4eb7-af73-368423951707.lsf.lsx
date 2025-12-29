@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="7" revision="1" build="3" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="f649e46c-f1d1-4eb7-af73-368423951707" />
+					<attribute id="Name" type="LSString" value="ARM_Shoes_B" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="97f37571-35e8-4cc8-8b0d-ff92d20ae0bb" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h88f2ee8bgcf61g4018gb48ageb0843ca7948" version="1" />
+				</node>
+			</children>
+		</node>
+	</region>
+</save>
