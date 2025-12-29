@@ -1,0 +1,484 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="10" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="0d6cf147-e47a-481e-9ed7-a2d85e358d2c" />
+					<attribute id="Name" type="LSString" value="ARM_StuddedLeather_CultOfAbsolute" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="19451420-13f6-444c-a15b-7abb6dde3f91" />
+					<attribute id="VisualTemplate" type="FixedString" value="4cd88e28-cafd-5461-7d10-c2860d4173fa" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="f80d7634-24e0-507c-453a-7dd06e09b04b" />
+					<attribute id="Icon" type="FixedString" value="Generated_ARM_StuddedLeather_CultOfAbsolute" />
+					<attribute id="Stats" type="FixedString" value="ARM_StuddedLeather_CultOfAbsolute" />
+					<children>
+						<node id="Equipment">
+							<children>
+								<node id="ShortHair" />
+								<node id="LongHair" />
+								<node id="WavyShortHair" />
+								<node id="WavyLongHair" />
+								<node id="CurlyShortHair" />
+								<node id="CurlyLongHair" />
+								<node id="DreadShortHair" />
+								<node id="DreadLongHair" />
+								<node id="AfroShortHair" />
+								<node id="AfroLongHair" />
+								<node id="Visuals">
+									<children>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="7d73f501-f65e-46af-a13b-2cacf3985d05" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="bb71a6b0-b30c-36b8-00a7-bc3edf995759" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="4390343c-cc66-1bc4-d31a-5eaadeda0e90" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="b412b1a9-24b0-9b00-96d1-b53fad2a875f" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="b1a4b8bb-0f78-eec8-4896-003a5a1c2183" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="a7559d04-8ffa-9c45-9b61-4cb40720aa71" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="9de5f43a-4105-ce8f-e31b-9837f9a8dd0c" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="71180b76-5752-4a97-b71f-911a69197f58" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="b5c28756-f95d-9a7d-c519-ee82489068cf" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="e936b4b2-5c11-ff4a-a9b4-7a744844e508" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="0dfbfd3a-e7b1-ede1-6051-ed07f5d171af" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="f593ca9c-fb69-ce98-58b2-d240acb832ee" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="8f018691-9ad2-8fda-e332-4625fdc9be38" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="23e95273-2945-e172-99cc-c04506200b8f" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="e39505f7-f576-4e70-a99e-8e29cd381a11" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="2eb9daa4-a82a-5d79-d1a9-0d13cc807cf5" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="6f7311fe-64e5-a632-cefd-7a0b2f7abbbc" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="9bd8bca2-cecb-5a1c-fae6-6a0055b49f83" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="4bb1a24b-0f50-7284-d312-2ee51f8f6389" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="742255a3-cf40-db3b-7e7a-3f12570eaf78" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="226be61e-3ae1-fac0-a889-f430fcf8a198" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="47c0315c-7dc6-4862-b39b-8bf3a10f8b54" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="8eddbc74-1742-995a-ce70-edcce8dc0ff3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="d787ab90-479e-1ead-0674-e1f085c7bfd3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="1cb42a65-1975-1947-421c-8b08600901c3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="2400c809-9f26-be63-b777-6e9782ee94f4" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="93dd3918-2832-7fd2-9d89-bbe3880eb5ab" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="a8e66e75-1b7a-365f-d8ed-d93972f40951" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="f07faafa-0c6f-4f79-a049-70e96b23d51b" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="4f4562f1-96ff-4065-7eb3-6276b683c1b8" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="c85edbe7-5060-9de5-c2b7-d2d1030b929c" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="e6b09ea2-28db-d2c4-5ac1-ae8ee90239ec" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="acc90d46-c0fd-b670-1a11-b60dc349a6c8" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="4affb142-75d3-2d5a-4566-0fb20b08aeb9" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="555599dc-1b7a-ca41-8785-4c8a979b5c33" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="06aaae02-bb9e-4fa3-ac00-b08e13a5b0fa" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="4cd09480-01a1-caf0-2f57-11df580c2ee3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="d1d77ef7-d1ab-54e9-7dcf-dfdcc9a13bb1" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="439bcc62-a1bc-ce7b-a231-9a2cc12402e6" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="2eb1a693-f311-b6ea-7ffd-7c49f50c9a82" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="2c6a361e-4092-3b57-34e6-1b31d41ab9d2" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="d1d40797-0228-8c84-dad9-7718e4ee3b23" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="abf674d2-2ea4-4a74-ade0-125429f69f83" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="ef743324-dfa3-a004-2a84-2f1bc1f90834" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="7f130a2f-fa92-a299-4061-202611686512" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="5f336d65-4cea-549b-a6e9-49b84c16650e" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="5efacc13-6783-8dff-784c-480b075cf362" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="10df1df6-ee97-6086-6304-1005b548fab8" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="f1ca9591-1c7a-d06c-51a4-38aecb71e787" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="b4a34ce7-41be-44d9-8486-938fe1472149" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="bad2400b-4cf7-0099-172e-0de2ff48a5fe" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="7a0e5eaa-9a63-aab0-dc63-ea5025f761c3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="0fdb30a9-b118-7a2f-d2c4-be2847e93676" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="6865a123-bbf1-2eae-4a59-e67764527151" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="1af47904-2299-a1c5-0f99-85288c59547e" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="c7e3e162-8b6e-b100-dc6b-a15ff55f0d93" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="a933e2a8-aee1-4ecb-80d2-8f47b706f024" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="08e1e161-1c7d-42c8-b160-49acc961aa1d" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="f7e9ee35-edb9-4ae5-d747-8d79d0d6ab18" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="71e44cf9-82d5-8317-ebfc-f2c043507e91" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="bc774ac2-5c1e-39d6-1f72-ef7e3b15d116" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="8f00cf38-4588-433a-8175-8acdbbf33f33" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="694355ef-35d9-0f22-e07e-d05125806418" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="cd443828-8df8-db22-42a6-3ad9f1cca071" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="eada7c37-f7a0-3538-b3cb-6e28d4d70a8a" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="9a6cc08d-8712-58aa-b645-166c832eb4ea" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="3013e7ac-965b-3f2a-c25f-ca27e173a02b" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="abdc8147-b6d1-bc93-c78d-ad5e7b3a126f" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="5640e766-aa53-428d-815b-6a0b4ef95aca" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="11935e51-a606-73e7-0e79-25906f197944" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="93676c6d-d067-b3c7-3472-bc7adfbbcb4d" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="3568b8b0-7599-6b7c-d86c-a9471012131d" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="f40d666b-773b-e5d7-dcab-aac9ca29f548" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="6eb0da82-11dc-14b7-b240-7d285024a709" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="902ab396-0ce0-0251-d0a1-687c070cbddf" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="c491d027-4332-4fda-948f-4a3df6772baa" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="5b9d752d-4b17-3cb4-00c6-ea4b7564af10" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="7a995f12-32b5-6184-6a78-c9526cafa4ad" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="3fe1a129-bc64-828a-da4c-b3aca38f8015" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="b143555c-3b39-1365-bb8a-d14a62fa58ba" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="85ae910c-29c7-84bc-ddfb-6c37d6c019c9" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="e6eddf9d-1228-710e-f97d-d5d20adbbc14" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="9a8bbeba-850c-402f-bac5-ff15696e6497" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="79988d9c-5fac-4a16-a9d9-8ca15f3506b9" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="9c13bc9f-0f64-a07e-4b2e-b90927864f40" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="e0d57635-348f-fb64-1483-8b8310b61698" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="c1f5906a-a6df-68e7-aea9-dd2a99ce2f97" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="bba840c2-b733-f51f-4dc0-0c1a5fb04773" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="0e9d41f1-249c-f815-9dfd-7208370c0c74" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="6d38f246-15cb-48b5-9b85-378016a7a78e" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="a4449fb4-cc12-a0d6-ae0a-cfc8c1753bf3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="1a37b17c-b38b-1537-b0f5-99d335fc4541" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="35de253b-7a2a-cfcb-f92d-bde70c762c32" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="042c1bb3-f330-b1e2-0d92-f19a50454165" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="a95f4655-e532-1520-eaab-fd2c29f38697" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="6be87a49-2efd-6c63-2d1f-8a6040d84ab5" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="eb81b1de-985e-4e3a-8573-5717dc1fa15c" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="d787ab90-479e-1ead-0674-e1f085c7bfd3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="1cb42a65-1975-1947-421c-8b08600901c3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="2400c809-9f26-be63-b777-6e9782ee94f4" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="8eddbc74-1742-995a-ce70-edcce8dc0ff3" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="93dd3918-2832-7fd2-9d89-bbe3880eb5ab" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="a8e66e75-1b7a-365f-d8ed-d93972f40951" />
+												</node>
+											</children>
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="6dd3db4f-e2db-4097-b82e-12f379f94c2e" />
+											<children>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="2eb9daa4-a82a-5d79-d1a9-0d13cc807cf5" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="6f7311fe-64e5-a632-cefd-7a0b2f7abbbc" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="9bd8bca2-cecb-5a1c-fae6-6a0055b49f83" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="4bb1a24b-0f50-7284-d312-2ee51f8f6389" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="742255a3-cf40-db3b-7e7a-3f12570eaf78" />
+												</node>
+												<node id="MapValue">
+													<attribute id="Object" type="FixedString" value="226be61e-3ae1-fac0-a889-f430fcf8a198" />
+												</node>
+											</children>
+										</node>
+									</children>
+								</node>
+								<node id="Slot">
+									<attribute id="Object" type="FixedString" value="Body" />
+								</node>
+								<node id="ParentRace">
+									<children>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="f07faafa-0c6f-4f79-a049-70e96b23d51b" />
+											<attribute id="MapValue" type="guid" value="00000000-0000-0000-0000-000000000000" />
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="06aaae02-bb9e-4fa3-ac00-b08e13a5b0fa" />
+											<attribute id="MapValue" type="guid" value="00000000-0000-0000-0000-000000000000" />
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="9a8bbeba-850c-402f-bac5-ff15696e6497" />
+											<attribute id="MapValue" type="guid" value="00000000-0000-0000-0000-000000000000" />
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="6d38f246-15cb-48b5-9b85-378016a7a78e" />
+											<attribute id="MapValue" type="guid" value="00000000-0000-0000-0000-000000000000" />
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="eb81b1de-985e-4e3a-8573-5717dc1fa15c" />
+											<attribute id="MapValue" type="guid" value="00000000-0000-0000-0000-000000000000" />
+										</node>
+										<node id="Object" key="MapKey">
+											<attribute id="MapKey" type="guid" value="6dd3db4f-e2db-4097-b82e-12f379f94c2e" />
+											<attribute id="MapValue" type="guid" value="00000000-0000-0000-0000-000000000000" />
+										</node>
+									</children>
+								</node>
+								<node id="VisualSet">
+									<attribute id="BodySetVisual" type="FixedString" value="" />
+									<attribute id="ShowEquipmentVisuals" type="bool" value="False" />
+									<children>
+										<node id="MaterialOverrides">
+											<attribute id="MaterialResource" type="FixedString" value="" />
+											<children>
+												<node id="Vector3Parameters">
+													<attribute id="Parameter" type="FixedString" value="Custom_2" />
+													<attribute id="Value" type="fvec3" value="0.17677432 0.0014331344 0.0071550366" />
+													<attribute id="Enabled" type="bool" value="False" />
+													<attribute id="Color" type="bool" value="False" />
+													<attribute id="Custom" type="bool" value="True" />
+												</node>
+												<node id="Vector3Parameters">
+													<attribute id="Parameter" type="FixedString" value="Color_01" />
+													<attribute id="Value" type="fvec3" value="0.4045408 0.14799802 0.073827766" />
+													<attribute id="Enabled" type="bool" value="False" />
+													<attribute id="Color" type="bool" value="False" />
+													<attribute id="Custom" type="bool" value="True" />
+												</node>
+												<node id="Vector3Parameters">
+													<attribute id="Parameter" type="FixedString" value="Color_02" />
+													<attribute id="Value" type="fvec3" value="0.2631747 0.058187176 0.058187176" />
+													<attribute id="Enabled" type="bool" value="False" />
+													<attribute id="Color" type="bool" value="False" />
+													<attribute id="Custom" type="bool" value="True" />
+												</node>
+												<node id="Vector3Parameters">
+													<attribute id="Parameter" type="FixedString" value="Color_03" />
+													<attribute id="Value" type="fvec3" value="0.44787082 0.24680041 0.16364066" />
+													<attribute id="Enabled" type="bool" value="False" />
+													<attribute id="Color" type="bool" value="False" />
+													<attribute id="Custom" type="bool" value="True" />
+												</node>
+												<node id="MaterialPresets">
+													<children>
+														<node id="Object" key="MapKey">
+															<attribute id="MapKey" type="FixedString" value="02 Colour" />
+															<attribute id="ForcePresetValues" type="bool" value="True" />
+															<attribute id="MaterialPresetResource" type="FixedString" value="f2bdf2d6-c00b-4bff-40a8-bbdc396930e4" />
+															<attribute id="GroupName" type="FixedString" value="02 Colour" />
+														</node>
+													</children>
+												</node>
+											</children>
+										</node>
+										<node id="RealMaterialOverrides" />
+									</children>
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

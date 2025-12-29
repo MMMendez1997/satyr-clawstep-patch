@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="100" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="3b498702-834f-4989-a9d1-c0f3b38fbcfc" />
+					<attribute id="Name" type="LSString" value="MAG_Selunite_Isobel_Robe" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="204de787-46de-4d39-8fe0-2e080bf44a61" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hcf65ca9eg1624g4dc0ga8ceg38e6e4dd017f" version="2" />
+					<attribute id="Stats" type="FixedString" value="MAG_Selunite_Isobel_Robe" />
+					<attribute id="Description" type="TranslatedString" handle="h31cf9ee1g4e1cg4054g8bb8g324bbe6870b9" version="1" />
+				</node>
+			</children>
+		</node>
+	</region>
+</save>
